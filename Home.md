@@ -1,3 +1,3 @@
 Welcome to the fourtune-cat wiki!
 
-![image](images/first-mtg.jpeg)
+![image](/fourtune-cat/fourtune-cat/images/first-mtg.jpeg)
